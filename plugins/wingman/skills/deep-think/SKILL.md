@@ -1,13 +1,14 @@
 ---
 name: deep-think
-description: Hand a hard problem to the deep-thinker agent (Fable, high effort) — spec/plan authoring, adversarial review of a plan or diagnosis, or root-causing a defect that resisted a first pass. Builds the brief so the agent is grounded but NOT anchored by the driver's assumptions.
+description: Hand a hard problem to the deep-thinker agent (Opus 5.5, xhigh effort) — spec/plan authoring, adversarial review of a plan or diagnosis, or root-causing a defect that resisted a first pass. Builds the brief so the agent is grounded but NOT anchored by the driver's assumptions.
 ---
 
 # deep-think
 
-Delegate a hard problem to `deep-thinker` (Fable, high effort). The driver model stays the main
-worker; this skill buys lateral thinking on the problems where that matters, without paying
-Fable rates for ordinary work.
+Delegate a hard problem to `deep-thinker` (Opus 5.5, xhigh effort). The driver — also Opus 5.5,
+at high effort, since Ben's 2026-09-22 switch — stays the main worker; this skill buys a fresh
+context that has not seen the driver's conclusions, one effort level deeper, on the problems
+where that matters, instead of raising the whole session.
 
 **Invocation**: `/wingman:deep-think <problem>` (Claude Code) · the `wingman:deep-think` skill
 (Codex). `$ARGUMENTS` is the problem statement accompanying this invocation.
@@ -94,11 +95,14 @@ assumptions as facts. Re-read it before sending.
 
 ## Runtime translation
 
-- **Claude Code**: spawn the `deep-thinker` agent (`model: fable`, `effort: high`) — the role
-  ships in this plugin (`wingman`); no repo-local setup is needed.
+- **Claude Code**: spawn the `deep-thinker` agent (`model: opus` = Opus 5.5, `effort: xhigh`) —
+  the role ships in this plugin (`wingman`); no repo-local setup is needed. **Escalation:** if an
+  xhigh pass comes back without settling a problem that still matters, re-run the same brief
+  once with the Agent tool's `model: "fable"` override (Fable 5.1, Anthropic's model for the
+  hardest, longest-running work) and say in the result which model answered.
 - **Codex**: spawn the `deep-thinker` role (`.codex/agents/deep-thinker.toml`, repo-local).
   Never invoke the `claude` CLI. Record the runtime/model actually used; never claim Codex ran
-  Fable.
+  a Claude model.
 
 ## Brief template
 

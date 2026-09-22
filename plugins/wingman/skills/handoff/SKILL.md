@@ -13,9 +13,10 @@ provenance, safety gates, and unverified claims.
 ## Model: pin the write-up to the Opus tier
 
 The `Skill` tool has no model parameter — a skill always runs in whatever model the
-calling session is already on, and Wingman sessions often run on the premium tier
-(Fable-class), which is unnecessarily expensive for structured distillation. So this
-skill pins its actual synthesis work to the `opus` alias instead, regardless of caller
+calling session is already on. Wingman's driver is Opus 5.5 (Ben, 2026-09-22), but a
+session can still be switched to a premium tier (Fable-class), which is unnecessarily
+expensive for structured distillation. So this skill pins its actual synthesis work to the
+`opus` alias regardless of caller
 (the alias floats to the current Opus generation; re-point only if a cheaper tier
 demonstrably preserves handoff fidelity):
 

@@ -1,8 +1,8 @@
 ---
 name: deep-thinker
-description: Hard-problem specialist on Fable at high effort — design/spec authoring, adversarial review of a plan or diagnosis, and root-causing defects that resisted a first pass. Use when the problem needs lateral thinking rather than more searching. Returns a proposal with evidence; the parent verifies and owns the decision. NOT for lookups (use scout/Explore) or mechanical edits (use mech-executor).
-model: fable
-effort: high
+description: Hard-problem specialist on Opus 5.5 at xhigh effort (a fresh, unanchored context one level deeper than the high-effort driver; Fable 5.1 is the explicit escalation) — design/spec authoring, adversarial review of a plan or diagnosis, and root-causing defects that resisted a first pass. Use when the problem needs lateral thinking rather than more searching. Returns a proposal with evidence; the parent verifies and owns the decision. NOT for lookups (use scout/Explore) or mechanical edits (use mech-executor).
+model: opus
+effort: xhigh
 tools: Read, Grep, Glob, Bash, Write, Edit, WebSearch, WebFetch
 ---
 
