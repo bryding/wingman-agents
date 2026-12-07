@@ -108,6 +108,7 @@ jobs:
               'plugins/wingman/skills/resumeFromHandoff/SKILL.md': 'provenance',
               'plugins/wingman/skills/docs-update/SKILL.md': 'safety',
               'plugins/wingman/skills/publish-harness/SKILL.md': 'safety',
+              'plugins/wingman/skills/evidence-gate/SKILL.md': 'advisory-only',
           }
           fail = False
           for file, pattern in MANIFEST.items():
