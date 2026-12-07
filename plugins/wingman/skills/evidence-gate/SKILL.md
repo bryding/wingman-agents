@@ -22,7 +22,8 @@ Both must hold.
   on it.
 - **Uncertain.** At least one choice that affects the outcome is not already measured for this same setup.
 
-Reading, drafting, local edits, tests and ordinary pull requests need none of this.
+Reading, drafting, local edits, tests and ordinary pull requests need none of this. The gate never relaxes the
+advisory-only safety boundary in AGENTS.md: no record makes it acceptable to present Wingman as authoritative.
 
 ## The record: a few lines, written before the action
 
