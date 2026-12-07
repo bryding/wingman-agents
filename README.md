@@ -31,7 +31,7 @@ a stale clone), `--remove`, `--help`.
 
 | Component | Contents |
 |---|---|
-| Skills | `wingman-review` (Sonnet-pinned multi-agent diff review), `deep-think` (hand a hard open problem to `deep-thinker` with an unanchored brief), `handoff` / `resumeFromHandoff` (the context-clear loop around the machine-local `local-handoff.md` baton), `docs-update` (repo documentation audit), `publish-harness` (how to edit and publish anything in this repo) |
+| Skills | `wingman-review` (Sonnet-pinned multi-agent diff review), `deep-think` (hand a hard open problem to `deep-thinker` with an unanchored brief), `handoff` / `resumeFromHandoff` (the context-clear loop around the machine-local `local-handoff.md` baton), `docs-update` (repo documentation audit), `publish-harness` (how to edit and publish anything in this repo), `evidence-gate` (before a consequential action: list the choices, say what each rests on, settle your own guesses, then act; holds the lessons carried over from the Final Factory harness) |
 | Roles (Claude Code only) | `Explore`, `scout`, `mech-executor`, `verifier` — the pinned cheap-model delegation workers routed by wingman's `AGENTS.md` — plus `deep-thinker` (Opus 5.5 @ xhigh effort, the one deliberately deeper role; used only via `deep-think`) |
 
 Skill invocations are namespaced: `/wingman:handoff`, `/wingman:wingman-review`, and so on.
