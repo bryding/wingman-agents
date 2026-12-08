@@ -9,7 +9,11 @@ wingman. See README.md for install instructions.
 ```
 .claude-plugin/marketplace.json     Claude Code marketplace — 1 entry, with a version
 .agents/plugins/marketplace.json    Codex marketplace — same plugin, NO version here
+.agents/plugins.json                Antigravity CLI (agy) plugin list: scans plugins/ one level
+                                    deep. FF Factory's agy sessions inherit it from the Claude
+                                    marketplace checkout (ff-factory docs/agy-runtime.md)
 plugins/wingman/
+  plugin.json                       agy plugin manifest — name only, no version
   .claude-plugin/plugin.json        Claude plugin manifest — name + version
   .codex-plugin/plugin.json         Codex plugin manifest — name + version + skills glob
   skills/<skill>/SKILL.md           SHARED by both tools. Frontmatter: name + description
